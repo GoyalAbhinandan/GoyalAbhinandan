@@ -40,10 +40,11 @@
 </p>
 
 <p align="center">
-<a href="https://linkedin.com/in/iamabhinandangoyal"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img src="profile/cards/link-linkedin-light.svg" width="23%" alt="LinkedIn"></picture></a>
-<a href="https://learn.microsoft.com/en-us/users/abhinandanjaen/credentials?tab=credentials-tab"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-microsoft-learn-dark.svg"><img src="profile/cards/link-microsoft-learn-light.svg" width="23%" alt="Microsoft Learn"></picture></a>
-<a href="https://github.com/GoyalAbhinandan"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" width="23%" alt="GitHub"></picture></a>
-<a href="mailto:abhinandanjaen@zohomail.in"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img src="profile/cards/link-email-light.svg" width="23%" alt="Email"></picture></a>
+<a href="https://abhinandangoyal-etcscqerbadeeggg.indiasouthcentral-01.azurewebsites.net/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-portfolio-dark.svg"><img src="profile/cards/link-portfolio-light.svg" width="19%" alt="Portfolio"></picture></a>
+<a href="https://linkedin.com/in/iamabhinandangoyal"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img src="profile/cards/link-linkedin-light.svg" width="19%" alt="LinkedIn"></picture></a>
+<a href="https://learn.microsoft.com/en-us/users/abhinandanjaen/credentials?tab=credentials-tab"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-microsoft-learn-dark.svg"><img src="profile/cards/link-microsoft-learn-light.svg" width="19%" alt="Microsoft Learn"></picture></a>
+<a href="https://github.com/GoyalAbhinandan"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" width="19%" alt="GitHub"></picture></a>
+<a href="mailto:abhinandanjaen@zohomail.in"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img src="profile/cards/link-email-light.svg" width="19%" alt="Email"></picture></a>
 </p>
 
 <p align="center">

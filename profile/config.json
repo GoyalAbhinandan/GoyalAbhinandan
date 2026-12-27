@@ -124,6 +124,7 @@
   "highlightsLink": "LinkedIn",
 
   "links": [
+    { "label": "Portfolio", "url": "https://abhinandangoyal-etcscqerbadeeggg.indiasouthcentral-01.azurewebsites.net/", "icon": "globe" },
     { "label": "LinkedIn", "url": "https://linkedin.com/in/iamabhinandangoyal", "icon": "profile" },
     { "label": "Microsoft Learn", "url": "https://learn.microsoft.com/en-us/users/abhinandanjaen/credentials?tab=credentials-tab", "icon": "book" },
     { "label": "GitHub", "url": "https://github.com/GoyalAbhinandan", "icon": "si:github" },

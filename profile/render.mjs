@@ -68,8 +68,11 @@ function layout({ config, career, photo, activity, today, warn }) {
       { width: '49%', link: highlight.link ?? linkedIn },
     ),
   );
+  // Link buttons share a row, up to five: 23% wide for four, 19% for five.
+  const linksPerRow = Math.min(Math.max(config.links.length, 4), 5);
   const links = config.links.map((link) =>
-    card(`link-${slug(link.label)}`, link.label, (theme) => linkCard(theme, { link, warn }), { width: '23%', link: link.url }),
+    card(`link-${slug(link.label)}`, link.label, (theme) => linkCard(theme, { link, warn }),
+      { width: `${Math.floor(95 / linksPerRow)}%`, link: link.url }),
   );
   const pairs = (items, size) => Array.from({ length: Math.ceil(items.length / size) }, (_, i) => items.slice(i * size, i * size + size));
 
@@ -102,7 +105,7 @@ function layout({ config, career, photo, activity, today, warn }) {
     [card('highlights', labels.highlights,
       (theme) => highlightsHeadingCard(theme, { config, rand: rand('highlights') }))],
     ...pairs(highlights, 2),
-    ...pairs(links, 4),
+    ...pairs(links, linksPerRow),
     [card('footer', `${footer.command}: ${list(footer.pillars)}. ${footer.result.replaceAll('{count}', footer.pillars.length)}`,
       (theme) => footerCard(theme, { config }))],
   ].filter(Boolean);

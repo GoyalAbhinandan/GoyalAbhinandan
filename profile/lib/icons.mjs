@@ -20,6 +20,7 @@ const LINE = {
   mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M4 7l8 6 8-6"/>',
   profile: '<rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="2.3"/><path d="M5.5 16.5c.5-1.9 1.9-3 3.5-3s3 1.1 3.5 3M14.5 9.5h3.5M14.5 13h3.5"/>',
   book: '<path d="M12 6.5C10 5 7.5 4.5 3.5 4.5v13c4 0 6.5.5 8.5 2 2-1.5 4.5-2 8.5-2v-13c-4 0-6.5.5-8.5 2zM12 6.5v13"/>',
+  globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z"/>',
   pin: '<path d="M12 21.5s-7-5.8-7-11.5a7 7 0 0 1 14 0c0 5.7-7 11.5-7 11.5z"/><rect x="9.5" y="7.5" width="5" height="5" rx="1.2"/>',
   pillars: '<path d="M2.5 8 12 3l9.5 5zM4.5 10.5V18M8.25 10.5V18M12 10.5V18M15.75 10.5V18M19.5 10.5V18M2.5 21h19"/>',
   'landing-zone': '<rect x="4" y="3" width="6.5" height="6" rx="1"/><rect x="13.5" y="3" width="6.5" height="6" rx="1"/><path d="M7.25 9v3.5h9.5V9M12 12.5V16"/><rect x="3" y="16" width="18" height="5" rx="1"/>',
