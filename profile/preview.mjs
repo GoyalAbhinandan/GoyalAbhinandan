@@ -26,6 +26,8 @@ const page = (readme) => `<!doctype html>
   img { max-width: 100%; }
   .light { background: #fff; border-color: #d1d9e0; }
   .dark { background: #0d1117; border-color: #3d444d; color: #f0f6fc; }
+  .light a { color: #0969da; }
+  .dark a { color: #4493f8; }
 </style>
 <header>GitHub profile README width (846px). <a href="#light">Light</a><a href="#dark">Dark</a><a href="/">Replay animations</a></header>
 <main>

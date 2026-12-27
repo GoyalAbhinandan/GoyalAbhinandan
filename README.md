@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+🌐 <a href="https://abhinandangoyal-etcscqerbadeeggg.indiasouthcentral-01.azurewebsites.net/"><strong>Visit my website</strong></a>
+</p>
+
+<p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/career-log-dark.svg"><img src="profile/cards/career-log-light.svg" width="100%" alt="Career log: May 2026 to present, Senior Support Escalation Engineer, Mission Critical Services for Azure Events, Microsoft. lead: Well-Architected architecture reviews and production readiness for business-critical Azure events; Aug 2025 to May 2026, Support Escalation Engineer, Azure Core IaaS, Microsoft. harden: resiliency and configuration recommendations from Sev 1 root causes across compute, storage and networking; Dec 2020 to Aug 2025, Support Engineer, Azure, Microsoft. advise: architecture validation, migration and modernization across Azure IaaS, AKS and App Service; Jul 2017 to Dec 2020, Support Engineer, Windows Core, Microsoft. build: Windows Server platform depth, from kernel dump analysis to large-scale deployments and PowerShell automation; Feb 2016 to Jul 2017, Support Engineer, Windows Core, Teamware Solutions (Microsoft supplier engagement). init: enterprise Windows Server, high availability, Failover Clustering and Active Directory."></picture>
 </p>
 

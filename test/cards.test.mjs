@@ -60,6 +60,8 @@ test('every card is valid, self-contained SVG and is shown in the README', async
     assert.ok(readme.includes(`profile/cards/${file}`), `${file} is not in the README`);
   }
   for (const [, alt] of readme.matchAll(/<img [^>]*alt="([^"]*)"/g)) assert.ok(alt.length > 0);
+  const website = config.links.find((l) => l.label === config.headerLink);
+  if (website) assert.ok(readme.split('</p>')[1].includes(`href="${website.url}"`), 'the website link sits under the header');
   const linkRows = readme.split('</p>').filter((row) => row.includes('profile/cards/link-'));
   assert.equal(linkRows.length, Math.ceil(config.links.length / 5), 'up to five link buttons share a row');
   assert.match(await card('github-activity-light.svg'), />Sample data</);
