@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-🌐 <a href="https://abhinandangoyal-etcscqerbadeeggg.indiasouthcentral-01.azurewebsites.net/"><strong>Watch my portfolio build itself</strong></a>
+🌐 <a href="https://abhinandangoyal-etcscqerbadeeggg.indiasouthcentral-01.azurewebsites.net/"><strong>View my portfolio</strong></a>
 </p>
 
 <p align="center">
