@@ -1,0 +1,184 @@
+{
+  "username": "GoyalAbhinandan",
+  "headerName": "ABHINANDAN",
+  "fullName": "Abhinandan Goyal",
+  "role": "Azure IaaS & PaaS Specialist · Cloud Solution Architecture",
+  "tagline": "{years}+ years delivering for Microsoft strategic enterprise customers",
+  "location": "Noida, India (Remote)",
+  "photo": "photo.jpg",
+  "photoCrop": null,
+  "githubActivity": false,
+  "azureSince": "2020-12",
+
+  "career": [
+    {
+      "message": "lead: Well-Architected architecture reviews and production readiness for business-critical Azure events",
+      "title": "Senior Support Escalation Engineer",
+      "team": "Mission Critical Services for Azure Events, Microsoft",
+      "start": "2026-05",
+      "end": "present",
+      "group": "Azure architecture reviews"
+    },
+    {
+      "message": "harden: resiliency and configuration recommendations from Sev 1 root causes across compute, storage and networking",
+      "title": "Support Escalation Engineer",
+      "team": "Azure Core IaaS, Microsoft",
+      "start": "2025-08",
+      "end": "2026-05",
+      "group": "Azure IaaS and PaaS"
+    },
+    {
+      "message": "advise: architecture validation, migration and modernization across Azure IaaS, AKS and App Service",
+      "title": "Support Engineer",
+      "team": "Azure, Microsoft",
+      "start": "2020-12",
+      "end": "2025-08",
+      "group": "Azure IaaS and PaaS"
+    },
+    {
+      "message": "build: Windows Server platform depth, from kernel dump analysis to large-scale deployments and PowerShell automation",
+      "title": "Support Engineer",
+      "team": "Windows Core, Microsoft",
+      "start": "2017-07",
+      "end": "2020-12",
+      "group": "Windows Server infrastructure"
+    },
+    {
+      "message": "init: enterprise Windows Server, high availability, Failover Clustering and Active Directory",
+      "title": "Support Engineer",
+      "team": "Windows Core, Teamware Solutions (Microsoft supplier engagement)",
+      "start": "2016-02",
+      "end": "2017-07",
+      "group": "Windows Server infrastructure"
+    }
+  ],
+
+  "stack": [
+    { "name": "Well-Architected", "icon": "pillars" },
+    { "name": "Landing Zones", "icon": "landing-zone" },
+    { "name": "Azure Migrate", "icon": "migrate" },
+    { "name": "Virtual Machines", "icon": "vm" },
+    { "name": "Azure Storage", "icon": "storage" },
+    { "name": "Virtual Network", "icon": "network" },
+    { "name": "ExpressRoute", "icon": "route" },
+    { "name": "Site Recovery", "icon": "recovery" },
+    { "name": "AKS", "icon": "si:kubernetes" },
+    { "name": "App Service", "icon": "webapp" },
+    { "name": "API Management", "icon": "api" },
+    { "name": "Azure SQL", "icon": "sql" },
+    { "name": "Data Factory", "icon": "factory" },
+    { "name": "Databricks", "icon": "si:databricks" },
+    { "name": "Azure OpenAI", "icon": "spark" },
+    { "name": "Entra ID", "icon": "identity" }
+  ],
+
+  "certifications": [
+    { "code": "AZ-305", "name": "Solutions Architect Expert", "wide": true },
+    { "code": "AZ-104", "name": "Administrator" },
+    { "code": "AZ-700", "name": "Network Engineer" },
+    { "code": "AZ-140", "name": "Virtual Desktop" },
+    { "code": "AI-102", "name": "AI Engineer" },
+    { "code": "DP-900", "name": "Data Fundamentals" },
+    { "code": "CCNP", "name": "Cisco Certified Network Professional" },
+    { "code": "CCNA", "name": "Cisco Certified Network Associate" },
+    { "code": "MCT", "name": "Microsoft Certified Trainer" },
+    { "code": "Prosci", "name": "Change Practitioner" },
+    { "code": "Kepner-Tregoe", "name": "Problem Management", "wide": true }
+  ],
+  "awards": [
+    { "name": "CSS Impact Award", "year": 2022 },
+    { "name": "Architects of Excellence", "year": 2021 }
+  ],
+  "education": {
+    "degree": "B.Tech Computer Science Engineering",
+    "school": "Punjab Technical University",
+    "year": 2015
+  },
+
+  "highlights": [
+    {
+      "title": "Well-Architected architecture reviews",
+      "sentence": "Customer-funded architecture reviews and technical assessments for business-critical Azure events, with prioritized recommendations on security, resiliency, performance and governance.",
+      "focus": "Architecture",
+      "tags": ["Well-Architected", "Risk assessment", "Go-live readiness"]
+    },
+    {
+      "title": "Migration and modernization",
+      "sentence": "Windows and Linux VMs, Azure Virtual Desktop, AKS, App Service and clustered SQL Server, with adoption blockers removed and resilient Azure platform patterns recommended.",
+      "focus": "Migration",
+      "tags": ["Rehost and replatform", "AKS and App Service", "SQL Server"]
+    },
+    {
+      "title": "Data platform and network readiness",
+      "sentence": "Data Factory and Databricks pipeline reliability, cluster capacity and network throughput reviewed for peak load, with remediation priorities agreed with customer teams.",
+      "focus": "PaaS and data",
+      "tags": ["Data Factory", "Databricks", "Networking"]
+    },
+    {
+      "title": "Technical enablement",
+      "sentence": "Launched the Windows on Azure program with curriculum and hands-on labs for a first cohort in India; it was later adopted globally.",
+      "focus": "Enablement",
+      "tags": ["Microsoft Certified Trainer", "Curriculum and labs", "Mentoring"]
+    }
+  ],
+  "highlightsLink": "LinkedIn",
+
+  "links": [
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/iamabhinandangoyal", "icon": "profile" },
+    { "label": "Microsoft Learn", "url": "https://learn.microsoft.com/en-us/users/abhinandanjaen/credentials?tab=credentials-tab", "icon": "book" },
+    { "label": "GitHub", "url": "https://github.com/GoyalAbhinandan", "icon": "si:github" },
+    { "label": "Email", "url": "mailto:abhinandanjaen@zohomail.in", "icon": "mail" }
+  ],
+
+  "footer": {
+    "command": "$ well-architected-review",
+    "pillars": ["Reliability", "Security", "Cost Optimization", "Operational Excellence", "Performance Efficiency"],
+    "result": "{count} of {count} pillars reviewed. Ready for go-live."
+  },
+
+  "labels": {
+    "careerLog": "Career log",
+    "careerLogCommand": "$ git log --graph",
+    "stack": "Stack",
+    "credentials": "Credentials",
+    "numbers": "Career in numbers",
+    "logScale": "log scale",
+    "years": "years of experience",
+    "azureYears": "years on Azure",
+    "certifications": "certifications",
+    "expertise": "areas of expertise",
+    "awards": "awards",
+    "timeByPlatform": "Time by platform",
+    "careerGraph": "Career graph",
+    "careerGraphNote": "one square per week",
+    "totalExperience": "Total experience",
+    "azureTime": "Time on Azure",
+    "currentRole": "Current role",
+    "present": "present",
+    "highlights": "Highlights",
+    "activity": "GitHub activity",
+    "totalContributions": "total contributions",
+    "currentStreak": "current streak",
+    "longestStreak": "longest streak",
+    "day": "day",
+    "days": "days",
+    "sampleData": "Sample data"
+  },
+
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
