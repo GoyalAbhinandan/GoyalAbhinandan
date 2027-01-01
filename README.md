@@ -22,11 +22,11 @@
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/career-numbers-dark.svg"><img src="profile/cards/career-numbers-light.svg" width="49%" alt="Career in numbers: 10+ years of experience, 6+ years on Azure, 11 certifications, 16 areas of expertise, 2 awards."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/time-by-platform-dark.svg"><img src="profile/cards/time-by-platform-light.svg" width="49%" alt="Time by platform: Windows Server infrastructure 45% (4 yr 10 mo), Azure IaaS and PaaS 50% (5 yr 5 mo), Azure architecture reviews 5% (7 mo)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/time-by-platform-dark.svg"><img src="profile/cards/time-by-platform-light.svg" width="49%" alt="Time by platform: Windows Server infrastructure 44% (4 yr 10 mo), Azure IaaS and PaaS 50% (5 yr 5 mo), Azure architecture reviews 6% (8 mo)."></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/career-graph-dark.svg"><img src="profile/cards/career-graph-light.svg" width="100%" alt="Career graph, one square per week, Feb 2016 to Dec 2026. Total experience: 10 yr 10 mo. Time on Azure: 6 yr since Dec 2020. Current role: 7 mo since May 2026."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/career-graph-dark.svg"><img src="profile/cards/career-graph-light.svg" width="100%" alt="Career graph, one square per week, Feb 2016 to Jan 2027. Total experience: 10 yr 11 mo. Time on Azure: 6 yr 1 mo since Dec 2020. Current role: 8 mo since May 2026."></picture>
 </p>
 
 <p align="center">
